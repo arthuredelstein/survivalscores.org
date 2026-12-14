@@ -44,6 +44,9 @@
     },
     "nodemon": {
       "minimatch": "^11.0.10"
+    },
+    "five-server": {
+      "node-html-parser": "9.0.22"
     }
   },
   "overridesMeta": {
@@ -62,6 +65,10 @@
     "nodemon.minimatch": {
       "expires": "2027-01-04",
       "reason": "Remove when nodemon depends on minimatch 11.0.8+"
+    },
+    "five-server.node-html-parser": {
+      "expires": "2027-01-13",
+      "reason": "Remove when five-server depends on node-html-parser 9+ so css-what 8.1+ is installed"
     }
   }
 }
