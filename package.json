@@ -19,7 +19,7 @@
     "clean-html": "^2.0.1",
     "csv-parse": "^7.0.2",
     "es-main": "^1.4.0",
-    "jsdom": "^20.0.0",
+    "jsdom": "^29.1.1",
     "lodash": "^4.17.21",
     "marked": "^18.0.7",
     "nodemon": "^3.1.14",
@@ -38,7 +38,6 @@
   },
   "overrides": {
     "puppeteer": "25.16.0",
-    "chokidar": "^4.0.3",
     "html-validate": {
       "glob": "^14.0.7"
     },
@@ -47,16 +46,15 @@
     },
     "five-server": {
       "node-html-parser": "9.0.22"
+    },
+    "htmlparser2": {
+      "domutils": "4.1.2"
     }
   },
   "overridesMeta": {
     "puppeteer": {
       "expires": "2027-01-04",
       "reason": "Remove when capture-website supports puppeteer 25+"
-    },
-    "chokidar": {
-      "expires": "2027-01-04",
-      "reason": "Remove when five-server/nodemon depend on chokidar 4+"
     },
     "html-validate.glob": {
       "expires": "2027-01-04",
@@ -69,6 +67,10 @@
     "five-server.node-html-parser": {
       "expires": "2027-01-13",
       "reason": "Remove when five-server depends on node-html-parser 9+ so css-what 8.1+ is installed"
+    },
+    "htmlparser2.domutils": {
+      "expires": "2027-01-27",
+      "reason": "Remove when clean-html depends on htmlparser2 11+ / domutils 4.1.2+, or when clean-html is replaced"
     }
   }
 }
