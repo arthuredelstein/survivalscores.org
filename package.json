@@ -38,10 +38,8 @@
   },
   "overrides": {
     "puppeteer": "25.16.0",
-    "html-validate": {
-      "glob": "^14.0.7"
-    },
     "five-server": {
+      "html-validate": "11.30.0",
       "node-html-parser": "9.0.22"
     },
     "htmlparser2": {
@@ -53,9 +51,9 @@
       "expires": "2027-01-04",
       "reason": "Remove when capture-website supports puppeteer 25+"
     },
-    "html-validate.glob": {
-      "expires": "2027-01-04",
-      "reason": "Remove when five-server uses html-validate 11.1+ (no glob) or glob 14.0.6+"
+    "five-server.html-validate": {
+      "expires": "2027-01-31",
+      "reason": "Remove when five-server depends on html-validate 11.1+ so glob is no longer installed"
     },
     "five-server.node-html-parser": {
       "expires": "2027-01-13",
